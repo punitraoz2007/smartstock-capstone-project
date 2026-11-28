@@ -1,0 +1,6 @@
+{
+  "name": "SmartStock",
+  "description": "Inventory and billing management system with role-based access control, GST invoicing, stock ledger tracking, and sales analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
